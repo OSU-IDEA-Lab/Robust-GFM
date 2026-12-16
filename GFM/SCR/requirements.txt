@@ -1,4 +1,4 @@
-# SCR original-arm evaluation. Python 3.11.
+# SCR evaluation (original and invariant arms). Python 3.11.
 # Install torch for your CUDA build first, then:
 #   pip install -r requirements.txt
 torch-geometric==2.4.0

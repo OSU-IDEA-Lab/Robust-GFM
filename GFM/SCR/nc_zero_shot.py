@@ -1,7 +1,8 @@
-"""Zero-shot SCR on one original label-entity graph (no parameter updates).
+"""Zero-shot SCR on one label-entity graph (no parameter updates).
 
-Node classification and the IMDb / DBLP link tasks are posed as link prediction
-against a closed candidate list: genres, years, directors, or the 20 venues.
+DBLP paper-venue, IMDb movie-year, and reified ACM paper-subject are posed as
+link prediction against a closed candidate list: the 20 venues, the observed
+years, or the 56 subjects.
 The message graph is raw/train.txt. Held-out queries are raw/valid.txt and
 raw/test.txt. The predicted label is the argmax over candidates.txt when that
 file exists, otherwise over the training tails of the test relation.

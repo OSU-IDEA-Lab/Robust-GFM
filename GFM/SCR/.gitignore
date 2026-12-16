@@ -1,5 +1,5 @@
-upstream/
-kg-datasets/
+upstream
+kg-datasets
 results/
 .torch_extensions/
 __pycache__/
